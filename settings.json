@@ -1,0 +1,7 @@
+{
+  "favorites": {"NFL":["PHI","WAS"],"CFB":["TEX","MIA","TUL"],"NBA":["LAL"],"MLB":["LAD"]},
+  "collegeOut": [],
+  "weekendTakeovers": true,
+  "closeGameTakeovers": true,
+  "logoDownloads": true
+}

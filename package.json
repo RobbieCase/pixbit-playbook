@@ -1,0 +1,13 @@
+{
+  "name": "pixbit-playbook",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node run.mjs run",
+    "test": "node --test test.mjs integration.test.mjs deck.test.mjs scoreboard.test.mjs refresh.test.mjs",
+    "screenbook": "cd screenbook && node build.mjs && node parity.mjs"
+  }
+}
